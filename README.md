@@ -156,10 +156,6 @@ console.log(result.zip_url);
 
 <div align="center">
 
-<strong>K R I $ H A N A</strong> · <a href="https://github.com/ImKrishana">@ImKrishana</a>
-
-<strong>◤𝑺 𝑨 𝑻  𝒀 𝑨 𝑴 ◢</strong> · <a href="https://github.com/ftsatyam">@ftsatyam</a>
-
 
 </div>
 
